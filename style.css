@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+th{
+    color: white;
+    padding: 5px;
+    background-color: purple;
+}
+table {
+  border-collapse: collapse;           
+}
+table, th, td {
+  border: 1px solid gray; 
+}
+tbody tr:nth-child(odd){
+    background-color: lightgray;
+}   
